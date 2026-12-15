@@ -1,0 +1,21 @@
+# Build output
+app/.build/
+app/dist/
+*.log
+app/src/apps/cat_preview.png
+
+# Secrets: PID / UUID / AuthKey never go in the repo
+app/include/tuya_config_secrets.h
+
+# Firmware images (licensed builds embed device credentials)
+*.bin
+*.elf
+*.hex
+*.map
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc

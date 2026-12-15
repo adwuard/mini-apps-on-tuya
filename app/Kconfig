@@ -1,0 +1,12 @@
+menu "configure app (Mini Apps)"
+
+config AK_MINIAPPS_VOICE
+    bool "Enable cloud voice + MCP tools (ai_chat HOLD, needs Wi-Fi + PID + AI agent)"
+    default y
+    select ENABLE_AI_COMPONENTS
+
+config TUYA_PRODUCT_ID
+    string "product ID (bound to an AI agent) for cloud ASR + MCP"
+    default ""
+
+endmenu
